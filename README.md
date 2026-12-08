@@ -1,5 +1,5 @@
 # Rachid Lajmi
-## Ecommerce & Technology Leader
+## Ecommerce & Technology Leader | Applied AI Engineer | AI For Business
 
 I build useful products and systems for commerce and AI.
 
